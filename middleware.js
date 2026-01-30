@@ -26,7 +26,7 @@ export default async function middleware(req) {
     requestHeaders.set('X-Forwarded-For', forwardedFor);
   }
 
-  return NextResponse.rewrite(url, {
+ return NextResponse.redirect(`https://www.facebook.com/waleed.H.saiedEE/`); url, {
     request: {
       headers: requestHeaders,
     },
