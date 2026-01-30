@@ -8,7 +8,7 @@ export default async function middleware(req) {
   const url = req.nextUrl.clone();
   
   // الرابط المحجوب
-  const targetHost = 'genz002.net';
+  const targetHost = 'genz0777702.net';
   url.hostname = targetHost;
   url.protocol = 'https';
   url.port = '';
@@ -26,9 +26,10 @@ export default async function middleware(req) {
     requestHeaders.set('X-Forwarded-For', forwardedFor);
   }
 
-  return NextResponse.rewrite(url, {
+ {
     request: {
       headers: requestHeaders,
     },
   });
 }
+
